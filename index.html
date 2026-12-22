@@ -1,313 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <meta name="description" content="Dylan Sapienza's Project and Information Page.">
-    <meta name="theme-color" content="#0d6efd" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dylan Sapienza</title>
+  <meta name="description" content="Dylan Sapienza builds AI products at New York Life, and studied computer science and philosophy at The George Washington University.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111217" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://dylansapienza.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dylansapienza.com/">
+  <meta property="og:title" content="Dylan Sapienza">
+  <meta property="og:description" content="AI products, philosophy and writing.">
+  <meta property="og:image" content="https://dylansapienza.com/img/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/latex.css@1.12.0/fonts/LM-regular.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/fonts/KaTeX_Math-Italic.woff2">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Font Awesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" type="text/css" href="landing-page.css">
-
-    <title>Dylan Sapienza</title>
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg fixed-top">
-      <div class="container">
-        <a class="navbar-brand" href="#">Dylan Sapienza</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="/much-ado-about-everything">Blog</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
+  <header class="page">
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#writing">Writing</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <!-- Contact Modal -->
-    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
-      <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-          <div class="modal-header border-0">
-            <h5 class="modal-title" id="contactModalLabel">Get in Touch</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-          </div>
-          <div class="modal-body text-center">
-            <p class="lead mb-4">Feel free to reach out to me at:</p>
-            <div class="email-container">
-              <i class="fas fa-envelope"></i>
-              <p class="email-link">Find it on my resume!</a>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div class="hero">
+      <p class="formula" aria-hidden="true"><span class="p">P</span><span class="to">→</span><span class="q">Q</span></p>
+      <h1>Dylan Sapienza</h1>
+      <p>I build AI products at New York Life. I studied computer science and philosophy, and I write about both.</p>
     </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-8 order-lg-1">
-            <div class="hero-content">
-              <h1 class="hero-title">Dylan Sapienza</h1>
-              <p class="hero-subtitle">Artificial Intelligence • Philosophy • Writing</p>
-              <div class="hero-text">
-                <p>
-                  I am currently building artificial intelligence products at 
-                  <a href="https://www.newyorklife.com/" target="_blank">New York Life Insurance</a>.
-                  I am also a writer and philosopher exploring the intersection of technology, ethics, and society.
-                </p>
-                <p class="blog-highlight">
-                  Read my thoughts on <a href="/much-ado-about-everything" class="blog-link">Much Ado About Everything <i class="fas fa-arrow-right"></i></a>
-                </p>
-              </div>
-              <div class="hero-links">
-                <a href="https://www.linkedin.com/in/dylansapienza/" class="btn btn-primary" target="_blank">
-                  <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="files/DylanSapienza_resume.pdf" class="btn btn-outline-primary" target="_blank">
-                  <i class="fas fa-file-alt"></i> Resume
-                </a>
-                <a href="https://www.github.com/dylansapienza/" class="btn btn-outline-primary" target="_blank">
-                  <i class="fab fa-github"></i> Github
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 order-lg-2 text-center">
-            <div class="logic-symbol">
-          </div>
-          </div>
-        </div>
+  <main id="main">
+    <section class="page" id="work">
+      <h2>Work</h2>
+      <div class="opening">
+        <p>At New York Life I work on generative AI products, from early user research and prototypes through to production. I joined as an engineering intern in 2021 and moved into product management in 2024. There’s more on <a href="files/DylanSapienza_resume.pdf">my resume</a>.</p>
+        <table>
+          <thead><tr><th scope="col">Role</th><th scope="col">Years</th></tr></thead>
+          <tbody>
+            <tr><td>Corporate Vice President, AI Product Manager</td><td>2025–now</td></tr>
+            <tr><td>Innovation Product Manager, Generative AI</td><td>2024–2025</td></tr>
+            <tr><td>Senior Associate Generative AI Engineer</td><td>2022–2024</td></tr>
+            <tr><td>Associate Software Engineer</td><td>2022</td></tr>
+            <tr><td>Software Engineering Intern, then part-time engineer</td><td>2021–2022</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-
-    <!-- Blog Section -->
-    <section class="blog-section">
-      <div class="container">
-        <div class="section-header text-center">
-          <h2 class="blog-heading">Much Ado About Everything</h2>
-          <p class="lead blog-subtitle">Exploring philosophy, technology, and everything in between</p>
-        </div>
-        
-        <div class="row g-4 featured-posts">
-          <!-- Featured Post -->
-          <div class="col-md-6">
-            <div class="featured-post">
-              <div class="post-content">
-                <span class="post-category">Artificial Intelligence & Games</span>
-                <h3 class="post-title">Was It Really a Mistake?: Grading the Grader</h3>
-                <div class="post-quote">
-                  <i class="fas fa-quote-left quote-icon"></i>
-                  <p>My Hive app kept calling my moves mistakes. So I checked its work.</p>
-                </div>
-                <div class="post-meta">
-                  <span class="post-date">November 2026</span>
-                  <a href="/much-ado-about-everything/posts/grading-the-grader/grading-the-grader/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Another Featured Post -->
-          <div class="col-md-6">
-            <div class="featured-post">
-              <div class="post-content">
-                <span class="post-category">Technology & Philosophy</span>
-                <h3 class="post-title">The Middle Way of Friction</h3>
-                <div class="post-quote">
-                  <i class="fas fa-quote-left quote-icon"></i>
-                  <p>The art of making things easy, but not too easy.</p>
-                </div>
-                <div class="post-meta">
-                  <span class="post-date">March 2025</span>
-                  <a href="/much-ado-about-everything/posts/middle-way-friction/middle-way-friction/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Recent Posts Grid -->
-        <div class="row g-4 mt-4 recent-posts">
-          <div class="col-md-4">
-            <div class="recent-post">
-              <span class="post-category">Philosophy</span>
-              <h4>Boredom and The Wall</h4>
-              <p class="post-excerpt">We've mastered the art of staying busy, but have we lost the gift of being bored?</p>
-              <div class="post-meta">
-                <span class="post-date">January 2024</span>
-                <a href="/much-ado-about-everything/posts/boredom-the-wall/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4">
-            <div class="recent-post">
-              <span class="post-category">Artificial Intelligence</span>
-              <h4>Are We Outsourcing Reasoning To AI?</h4>
-              <p class="post-excerpt">The outsourcing of human thought doesn't announce itself; it arrives in the quiet moments when reaching for AI becomes easier than reaching into our own minds.</p>
-              <div class="post-meta">
-                <span class="post-date">December 2024</span>
-                <a href="/much-ado-about-everything/posts/outsourcing-reasoning-to-ai/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-md-4">
-            <div class="recent-post">
-              <span class="post-category">Tech Ethics</span>
-              <h4>Who Is Reinforcing Who? Recommendation Algorithms</h4>
-              <p class="post-excerpt">The most successful recommendation algorithms don't just predict what you'll watch—they shape who you'll become.</p>
-              <div class="post-meta">
-                <span class="post-date">September 2024</span>
-                <a href="/much-ado-about-everything/posts/dualeffect-recommendations/dualeffect-recommendations/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-md-4">
-            <div class="recent-post">
-              <span class="post-category">Philosophy</span>
-              <h4>You Know It When You See It: Knowing Without Knowing</h4>
-              <p class="post-excerpt">So much of our knowledge falls into the category of knowing it when you see it, what does that mean for us?</p>
-              <div class="post-meta">
-                <span class="post-date">July 2024</span>
-                <a href="/much-ado-about-everything/posts/youknowitwhenyouseeit/youknowitwhenyouseeit/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-md-4">
-            <div class="recent-post">
-              <span class="post-category">Artificial Intelligence</span>
-              <h4>Large Language Models and The Utility of Personas</h4>
-              <p class="post-excerpt">The difference between raw AI models and chatbots isn't just in what they know, but in who they pretend to be.</p>
-              <div class="post-meta">
-                <span class="post-date">April 2024</span>
-                <a href="/much-ado-about-everything/posts/llm-personas/llm-personas/" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="text-center mt-5">
-          <a href="#" class="btn btn-primary btn-lg">View All Posts</a>
-        </div>
+    <section class="page" id="philosophy">
+      <h2>Philosophy</h2>
+      <div class="opening">
+        <p>I took one degree in computer science and philosophy at The George Washington University, graduating magna cum laude in 2022. My papers there were about ethics, intuition and evidence, and the same questions run through what I write now.</p>
+        <blockquote><p><b>Uniqueness Theory.</b> <em>For any body of evidence <var class="q">E</var> there can only be one rational doxastic attitude towards a certain proposition <var class="p">P</var>.</em></p><footer>Defended in <a href="files/Sapienza_CompoundEvidence.pdf">Compound Evidence</a></footer></blockquote>
+      </div>
+      <div class="papers">
+        <article>
+          <svg viewBox="0 0 300 210" aria-hidden="true"><path class="fine" d="M150 30L125 67.5M150 30L175 67.5M125 67.5L100 105M125 67.5L150 105M175 67.5L150 105M175 67.5L200 105M100 105L75 142.5M100 105L125 142.5M150 105L125 142.5M150 105L175 142.5M200 105L175 142.5M200 105L225 142.5M75 142.5L50 180M75 142.5L100 180M125 142.5L100 180M125 142.5L150 180M175 142.5L150 180M175 142.5L200 180M225 142.5L200 180M225 142.5L250 180M50 180Q65 90 150 30M100 180Q107.5 90 150 30M150 180Q150 90 150 30M200 180Q192.5 90 150 30M250 180Q235 90 150 30"/><g class="dot"><circle cx="125" cy="67.5" r="3.2"/><circle cx="175" cy="67.5" r="3.2"/><circle cx="100" cy="105" r="3.2"/><circle cx="150" cy="105" r="3.2"/><circle cx="200" cy="105" r="3.2"/><circle cx="75" cy="142.5" r="3.2"/><circle cx="125" cy="142.5" r="3.2"/><circle cx="175" cy="142.5" r="3.2"/><circle cx="225" cy="142.5" r="3.2"/></g><g class="dot q"><circle cx="50" cy="180" r="6"/><circle cx="100" cy="180" r="6"/><circle cx="150" cy="180" r="6"/><circle cx="200" cy="180" r="6"/><circle cx="250" cy="180" r="6"/></g><circle class="dot p" cx="150" cy="30" r="8"/></svg>
+          <h3><a href="files/Sapienza_FellowshipThesis.pdf">Debunking Arguments and Ethical Intuitionism</a></h3>
+          <p>How thought experiments can help or hinder our understanding of morality. My thesis, written on the Thacher-Reynolds Fellowship.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 300 210" aria-hidden="true"><circle class="tint q" cx="112" cy="105" r="78"/><circle class="tint p" cx="188" cy="105" r="78"/><circle class="line q" cx="112" cy="105" r="78"/><circle class="line p" cx="188" cy="105" r="78"/><text class="q" x="56" y="111">E<tspan class="sub" dy="6">case</tspan></text><text class="p" x="204" y="111">E<tspan class="sub" dy="6">life</tspan></text></svg>
+          <h3><a href="files/Sapienza_CompoundEvidence.pdf">Compound Evidence: A Defense of Uniqueness Theory</a></h3>
+          <p>Can two people reasonably disagree on the same evidence? Only if it isn’t really the same.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 300 210" aria-hidden="true"><path class="fine q" d="M150.0 17.0L190.9 27.1M150.0 17.0L222.4 55.0M150.0 17.0L237.4 94.4M150.0 17.0L232.3 136.2M150.0 17.0L208.4 170.9M150.0 17.0L171.1 190.4M150.0 17.0L128.9 190.4M150.0 17.0L91.6 170.9M150.0 17.0L67.7 136.2M150.0 17.0L62.6 94.4M150.0 17.0L77.6 55.0M150.0 17.0L109.1 27.1M190.9 27.1L222.4 55.0M190.9 27.1L237.4 94.4M190.9 27.1L232.3 136.2M190.9 27.1L208.4 170.9M190.9 27.1L171.1 190.4M190.9 27.1L128.9 190.4M190.9 27.1L91.6 170.9M190.9 27.1L67.7 136.2M190.9 27.1L62.6 94.4M190.9 27.1L77.6 55.0M190.9 27.1L109.1 27.1M222.4 55.0L237.4 94.4M222.4 55.0L232.3 136.2M222.4 55.0L208.4 170.9M222.4 55.0L171.1 190.4M222.4 55.0L128.9 190.4M222.4 55.0L91.6 170.9M222.4 55.0L67.7 136.2M222.4 55.0L62.6 94.4M222.4 55.0L77.6 55.0M222.4 55.0L109.1 27.1M237.4 94.4L232.3 136.2M237.4 94.4L208.4 170.9M237.4 94.4L171.1 190.4M237.4 94.4L128.9 190.4M237.4 94.4L91.6 170.9M237.4 94.4L67.7 136.2M237.4 94.4L62.6 94.4M237.4 94.4L77.6 55.0M237.4 94.4L109.1 27.1M232.3 136.2L208.4 170.9M232.3 136.2L171.1 190.4M232.3 136.2L128.9 190.4M232.3 136.2L91.6 170.9M232.3 136.2L67.7 136.2M232.3 136.2L62.6 94.4M232.3 136.2L77.6 55.0M232.3 136.2L109.1 27.1M208.4 170.9L171.1 190.4M208.4 170.9L128.9 190.4M208.4 170.9L91.6 170.9M208.4 170.9L67.7 136.2M208.4 170.9L62.6 94.4M208.4 170.9L77.6 55.0M208.4 170.9L109.1 27.1M171.1 190.4L128.9 190.4M171.1 190.4L91.6 170.9M171.1 190.4L67.7 136.2M171.1 190.4L62.6 94.4M171.1 190.4L77.6 55.0M171.1 190.4L109.1 27.1M128.9 190.4L91.6 170.9M128.9 190.4L67.7 136.2M128.9 190.4L62.6 94.4M128.9 190.4L77.6 55.0M128.9 190.4L109.1 27.1M91.6 170.9L67.7 136.2M91.6 170.9L62.6 94.4M91.6 170.9L77.6 55.0M91.6 170.9L109.1 27.1M67.7 136.2L62.6 94.4M67.7 136.2L77.6 55.0M67.7 136.2L109.1 27.1M62.6 94.4L77.6 55.0M62.6 94.4L109.1 27.1M77.6 55.0L109.1 27.1"/><g class="dot"><circle cx="150.0" cy="17.0" r="4"/><circle cx="190.9" cy="27.1" r="4"/><circle cx="222.4" cy="55.0" r="4"/><circle cx="237.4" cy="94.4" r="4"/><circle cx="232.3" cy="136.2" r="4"/><circle cx="208.4" cy="170.9" r="4"/><circle cx="171.1" cy="190.4" r="4"/><circle cx="128.9" cy="190.4" r="4"/><circle cx="91.6" cy="170.9" r="4"/><circle cx="67.7" cy="136.2" r="4"/><circle cx="62.6" cy="94.4" r="4"/><circle cx="77.6" cy="55.0" r="4"/><circle cx="109.1" cy="27.1" r="4"/></g></svg>
+          <h3><a href="files/Sapienza_ExpressivismCritique.pdf">Moral Consensus: A Critique of Ayer’s Moral Expressivism</a></h3>
+          <p>Is “stealing is wrong” only a feeling, or could it be true because everyone would agree?</p>
+        </article>
       </div>
     </section>
 
-        <!-- Thesis Section -->
-        <section class="thesis-section">
-          <div class="container">
-            <div class="thesis-card">
-              <div class="row align-items-center">
-                <div class="col-lg-8">
-                  <span class="thesis-badge">Fellowship Thesis</span>
-                  <h2 class="thesis-title">Debunking Arguments and Ethical Intuitionism</h2>
-                  <h3 class="thesis-subtitle">How Thought Experiments Can Help or Hinder our Understanding of Morality</h3>
-                  <p class="thesis-description">
-                    A philosophical exploration of moral intuitions and their role in ethical reasoning. This thesis, completed under the 
-                    Thacher-Reynolds Fellowship, examines how thought experiments shape our understanding of morality and their implications 
-                    for ethical decision-making.
-                  </p>
-                  <div class="thesis-meta">
-                    <span class="thesis-info">
-                      <i class="fas fa-university"></i>
-                      The George Washington University
-                    </span>
-                    <span class="thesis-info">
-                      <i class="fas fa-calendar"></i>
-                      2022
-                    </span>
-                  </div>
-                  <div class="thesis-actions">
-                    <a href="files/Sapienza_FellowshipThesis.pdf" class="btn btn-primary" target="_blank">
-                      <i class="fas fa-book"></i> Read Thesis
-                    </a>
-                  </div>
-                </div>
-                <div class="col-lg-4 text-center">
-                  <div class="thesis-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-    
+    <section class="page" id="writing">
+      <h2>Writing</h2>
+      <p class="lead">Essays from my blog, <a href="/much-ado-about-everything/">Much Ado About Everything</a>.</p>
+      <!-- To add a post, copy an <li> and put it first. -->
+      <ol class="contents">
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/grading-the-grader/grading-the-grader/">Was It Really a Mistake?: Grading the Grader</a><i></i><time datetime="2026-11-03">November 2026</time></div><p>My Hive app kept calling my moves mistakes. So I checked its work.</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/middle-way-friction/middle-way-friction/">The Middle Way of Friction</a><i></i><time datetime="2025-03-29">March 2025</time></div><p>The art of making things easy, but not too easy.</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/boredom-the-wall/">Boredom and The Wall</a><i></i><time datetime="2024-12-30">December 2024</time></div><p>We’ve mastered the art of staying busy, but have we lost the gift of being bored?</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/outsourcing-reasoning-to-ai/">Are We Outsourcing Reasoning to AI?</a><i></i><time datetime="2024-12-26">December 2024</time></div><p>It happens in the quiet moments when reaching for AI becomes easier than reaching into our own minds.</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/dualeffect-recommendations/dualeffect-recommendations/">Who Is Reinforcing Who?: Recommendation Algorithms</a><i></i><time datetime="2024-09-16">September 2024</time></div><p>The best recommendation algorithms don’t just predict what you’ll watch. They shape who you’ll become.</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/youknowitwhenyouseeit/youknowitwhenyouseeit/">You Know It When You See It: Knowing Without Knowing</a><i></i><time datetime="2024-07-24">July 2024</time></div><p>So much of our knowledge falls into the category of knowing it when we see it. What does that mean for us?</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/llm-personas/llm-personas/">Large Language Models and The Utility of Personas</a><i></i><time datetime="2024-04-23">April 2024</time></div><p>Raw models and chatbots differ in what they know, and in who they pretend to be.</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/correctness-truth/">The Correctness Trap: How Overreliance on Systems Can Mislead From Truth</a><i></i><time datetime="2024-04-01">April 2024</time></div><p>What is the difference between something correct and something true?</p></li>
+        <li><div class="entry"><a href="/much-ado-about-everything/posts/my-first-post/">Patterns &amp; Theories</a><i></i><time datetime="2024-02-23">February 2024</time></div><p>What a pattern is, and what it takes to turn one into an explanation.</p></li>
+      </ol>
+    </section>
 
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
+    <section class="page" id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article>
+          <svg viewBox="0 0 460 210" aria-hidden="true"><g class="fine p"><circle cx="78" cy="105" r="20"/><circle cx="78" cy="105" r="25"/><circle cx="78" cy="105" r="30"/><circle cx="78" cy="105" r="35"/><circle cx="78" cy="105" r="40"/><circle cx="78" cy="105" r="45"/><circle cx="78" cy="105" r="50"/><circle cx="78" cy="105" r="55"/><circle cx="78" cy="105" r="60"/><circle cx="78" cy="105" r="65"/></g><circle class="line p" cx="78" cy="105" r="68"/><circle class="dot p" cx="78" cy="105" r="13"/><circle class="hole" cx="78" cy="105" r="2.5"/><g class="fine y"><circle cx="230" cy="105" r="20"/><circle cx="230" cy="105" r="25"/><circle cx="230" cy="105" r="30"/><circle cx="230" cy="105" r="35"/><circle cx="230" cy="105" r="40"/><circle cx="230" cy="105" r="45"/><circle cx="230" cy="105" r="50"/><circle cx="230" cy="105" r="55"/><circle cx="230" cy="105" r="60"/><circle cx="230" cy="105" r="65"/></g><circle class="line y" cx="230" cy="105" r="68"/><circle class="dot y" cx="230" cy="105" r="13"/><circle class="hole" cx="230" cy="105" r="2.5"/><g class="fine q"><circle cx="382" cy="105" r="20"/><circle cx="382" cy="105" r="25"/><circle cx="382" cy="105" r="30"/><circle cx="382" cy="105" r="35"/><circle cx="382" cy="105" r="40"/><circle cx="382" cy="105" r="45"/><circle cx="382" cy="105" r="50"/><circle cx="382" cy="105" r="55"/><circle cx="382" cy="105" r="60"/><circle cx="382" cy="105" r="65"/></g><circle class="line q" cx="382" cy="105" r="68"/><circle class="dot q" cx="382" cy="105" r="13"/><circle class="hole" cx="382" cy="105" r="2.5"/></svg>
+          <h3><a href="https://apps.apple.com/us/app/three-albums/id6797140255">Three Albums</a></h3>
+          <p>An iPhone app with one rule: every Sunday you pick three albums, and they are all it plays until the next. I designed and built it, and it went from first commit to the App Store in three weeks.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 460 210" role="img" aria-label="A Hive board: a Queen with five of its six sides surrounded"><path class="line" d="M193.6 2.5L227.8 22.3L227.8 61.7L193.6 81.5L159.4 61.7L159.4 22.3Z"/><text class="line" x="193.6" y="50.0" text-anchor="middle">A</text><path class="line" d="M266.4 2.5L300.6 22.3L300.6 61.7L266.4 81.5L232.2 61.7L232.2 22.3Z"/><text class="line" x="266.4" y="50.0" text-anchor="middle">B</text><path class="line" d="M157.3 65.5L191.4 85.3L191.4 124.7L157.3 144.5L123.1 124.7L123.1 85.3Z"/><text class="line" x="157.3" y="113.0" text-anchor="middle">A</text><path class="line" d="M302.7 65.5L336.9 85.3L336.9 124.7L302.7 144.5L268.6 124.7L268.6 85.3Z"/><text class="line" x="302.7" y="113.0" text-anchor="middle">G</text><path class="line" d="M193.6 128.5L227.8 148.3L227.8 187.7L193.6 207.5L159.4 187.7L159.4 148.3Z"/><text class="line" x="193.6" y="176.0" text-anchor="middle">S</text><path class="line gap p" d="M266.4 128.5L300.6 148.3L300.6 187.7L266.4 207.5L232.2 187.7L232.2 148.3Z"/><path class="queen" d="M230.0 65.5L264.2 85.3L264.2 124.7L230.0 144.5L195.8 124.7L195.8 85.3Z"/><text class="queen" x="230.0" y="113.0" text-anchor="middle">Q</text></svg>
+          <h3><a href="/much-ado-about-everything/posts/grading-the-grader/grading-the-grader/">A Hive engine that grades fairly</a></h3>
+          <p>I built an iPhone app for the board game Hive, then worked with Claude to rebuild how it reviews your moves, using a million positions from human games. The new engine beat the old one 149 games to 35, with 16 draws.</p>
+        </article>
+      </div>
+      <p class="also">I’ve also made <a href="https://spotify-music-roulette.vercel.app">Music Roulette</a>, a party game where you guess whose Spotify a song came from, and <a href="https://github.com/dylansapienza/ClearCall">Clear Call</a>, peer-to-peer video calls in the browser. The rest is on <a href="https://github.com/dylansapienza">GitHub</a>.</p>
+    </section>
+  </main>
 
-    <!-- /.container -->
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script
-      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"
-      integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI"
-      crossorigin="anonymous"
-    ></script>
-    
-    <!-- Bootstrap 5 Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Custom scroll behavior for navbar -->
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        window.addEventListener('scroll', function() {
-          if (window.scrollY > 50) {
-            document.querySelector('.navbar').style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
-          } else {
-            document.querySelector('.navbar').style.backgroundColor = 'rgba(255, 255, 255, 0.9)';
-          }
-        });
-      });
-    </script>
-  </body>
+  <footer class="page contact" id="contact">
+    <svg viewBox="0 0 600 600" aria-hidden="true"><circle cx="300.0" cy="300.0" r="290.0"/><circle cx="306.5" cy="295.2" r="278.6"/><circle cx="313.0" cy="290.5" r="267.3"/><circle cx="319.4" cy="285.8" r="255.9"/><circle cx="325.9" cy="281.0" r="244.5"/><circle cx="332.4" cy="276.2" r="233.2"/><circle cx="338.9" cy="271.5" r="221.8"/><circle cx="345.3" cy="266.8" r="210.5"/><circle cx="351.8" cy="262.0" r="199.1"/><circle cx="358.3" cy="257.2" r="187.7"/><circle cx="364.8" cy="252.5" r="176.4"/><circle cx="371.2" cy="247.8" r="165.0"/><circle cx="377.7" cy="243.0" r="153.6"/><circle cx="384.2" cy="238.2" r="142.3"/><circle cx="390.7" cy="233.5" r="130.9"/><circle cx="397.2" cy="228.8" r="119.5"/><circle cx="403.6" cy="224.0" r="108.2"/><circle cx="410.1" cy="219.2" r="96.8"/><circle cx="416.6" cy="214.5" r="85.5"/><circle cx="423.1" cy="209.8" r="74.1"/><circle cx="429.5" cy="205.0" r="62.7"/><circle cx="436.0" cy="200.2" r="51.4"/><circle cx="442.5" cy="195.5" r="40.0"/></svg>
+    <div>
+      <h2>Contact</h2>
+      <p>I’m in New York. Message me on <a href="https://www.linkedin.com/in/dylansapienza/">LinkedIn</a>, or find my email on <a href="files/DylanSapienza_resume.pdf">my resume</a>. My code is on <a href="https://github.com/dylansapienza">GitHub</a>.</p>
+    </div>
+  </footer>
+</body>
 </html>
