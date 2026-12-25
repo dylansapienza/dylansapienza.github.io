@@ -55,7 +55,7 @@ nav a:hover { text-decoration: underline; }
 blockquote { padding: 2px 0 2px 26px; border-left: 1px solid var(--ink); }
 blockquote footer { margin-top: 8px; font-size: 1.0625rem; color: var(--soft); }
 .papers, .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px clamp(28px, 4vw, 56px); margin-top: clamp(36px, 4vw, 56px); }
-.projects { grid-template-columns: 1fr 1fr; margin-top: 8px; }
+.projects { margin-top: 8px; }
 article svg { display: block; width: 100%; height: auto; margin-bottom: 18px; }
 article p { margin-top: 8px; }
 article h3 a { color: var(--ink); text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); }
